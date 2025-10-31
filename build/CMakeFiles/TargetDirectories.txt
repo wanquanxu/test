@@ -1,0 +1,3 @@
+/mnt/c/code/vscode/build/CMakeFiles/stl_test.dir
+/mnt/c/code/vscode/build/CMakeFiles/edit_cache.dir
+/mnt/c/code/vscode/build/CMakeFiles/rebuild_cache.dir
